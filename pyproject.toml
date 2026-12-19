@@ -1,0 +1,12 @@
+[project]
+name = "vectordb"
+version = "1.0.0"
+description = "Pure-Python HNSW, KD-Tree, and BruteForce vector search engine with FastAPI and Ollama RAG."
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.pyright]
+pythonVersion = "3.11"
+venvPath = "."
+venv = ".venv"
+executionEnvironments = [{ root = "." }]
